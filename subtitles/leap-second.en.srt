@@ -1,0 +1,22 @@
+1
+00:00:06,600 --> 00:00:10,700
+Forty years ago, December 31
+
+2
+00:00:39,600 --> 00:00:43,900
+Leap Second:
+the one extra second added to keep our clocks in step with the Earth
+
+3
+00:00:45,800 --> 00:00:50,100
+Today, December 31
+
+4
+00:00:50,800 --> 00:00:55,300
+NOTICE
+At midnight tonight, one second will be added. 23:59:60
+
+5
+00:03:30,500 --> 00:03:37,200
+To this day, the station clock
+runs one second slow.
